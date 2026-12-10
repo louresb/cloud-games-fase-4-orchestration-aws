@@ -1,3 +1,5 @@
+<!-- readme-language: pt-BR -->
+
 # FIAP Cloud Games - Fase 4 AWS
 
 Este repositorio centraliza a infraestrutura e a orquestracao da Fase 4 do FIAP Cloud Games: Kubernetes gerenciado, CI/CD, Redis, OpenSearch, NoSQL, registry privado, Ingress, secrets externos, rolling update e observabilidade.
